@@ -2,8 +2,8 @@
 
 Repositori ini berisi dua program praktikum Teori Graf yang ditulis dalam Jupyter Notebook:
 
-1. **`knights_tour.ipynb`** — mencari rupa-rupa jalur kuda (*Knight's Tour*) pada papan catur dengan algoritma heuristik Warnsdorff + backtracking + pengulangan acak.
-2. **`lis_tree.ipynb`** — mencari *Largest Increasing Subsequence* (LIS) dari sebuah deret bilangan dengan pendekatan struktur *tree*.
+1. **`knights_tour.ipynb`** — mencari rupa-rupa jalur kuda (*Knight's Tour*) pada papan catur dengan algoritma heuristik Warnsdorff + backtracking + pengulangan acak.(Praktikum 2)
+2. **`lis_tree.ipynb`** — mencari *Largest Increasing Subsequence* (LIS) dari sebuah deret bilangan dengan pendekatan struktur *tree*.(Praktikum 1)
 
 ---
 
@@ -315,6 +315,3 @@ Semua LIS:
 
 ---
 
-## Kelompok 12
-
-Dibuat untuk tugas praktikum Teori Graf.
